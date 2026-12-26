@@ -22,3 +22,8 @@ npm run dev
 ```
 
 Your application will be available at `http://localhost:5173`.
+
+## Deployment
+
+The production build is published under `/react/examples/` in the public
+`plurafy/plurafy` repository.
