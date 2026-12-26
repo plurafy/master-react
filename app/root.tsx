@@ -10,10 +10,13 @@ import {
 
 import type { Route } from "./+types/root";
 import "./app.css";
-import { Navigation } from "~/components/Navigation";
-import { navs } from "~/consts/registry";
 
 export const links: Route.LinksFunction = () => [
+  {
+    rel: "icon",
+    href: `${import.meta.env.BASE_URL}favicon.svg`,
+    type: "image/svg+xml",
+  },
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
   {
     rel: "preconnect",
@@ -39,17 +42,14 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Links />
       </head>
       <body className="min-h-screen">
-        <div className="flex h-screen overflow-hidden">
-          <Navigation navs={navs} />
-          <main className="min-w-0 flex-1 overflow-y-auto">
-            {handle?.title && (
-              <header className="flex flex-col gap-9 items-center">
-                <h1 className="text-4xl p-4 font-bold">{handle?.title}</h1>
-              </header>
-            )}
-            {children}
-          </main>
-        </div>
+        <main className="min-w-0">
+          {handle?.title && (
+            <header className="flex items-center justify-center">
+              <h1 className="p-4 text-4xl font-bold">{handle?.title}</h1>
+            </header>
+          )}
+          {children}
+        </main>
         <ScrollRestoration />
         <Scripts />
       </body>

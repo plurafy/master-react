@@ -5,7 +5,7 @@ export const FilterSelect = ({
   options = [],
   multiple = false,
 }: {
-  options: Array<{ id: string; label: string }>;
+  options: ReadonlyArray<{ id: string; label: string }>;
   multiple?: boolean;
 }) => {
   const id = useId();
