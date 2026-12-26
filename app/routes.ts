@@ -7,4 +7,5 @@ export default [
   route("/accordion", "routes/accordion.tsx"),
   route("/counter", "routes/counter.tsx"),
   route("/filter-select", "routes/filter-select.tsx"),
+  route("/timer", "routes/timer.tsx"),
 ] satisfies RouteConfig;

@@ -1,0 +1,25 @@
+  .container {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin-top: 50px;
+  }
+  .title { color: #333; }
+  .timeDisplay {
+    font-size: 4rem;
+    font-weight: bold;
+    margin: 20px 0;
+    font-family: monospace;
+  }
+  .buttonContainer { display: flex; justify-content: center; gap: 15px; }
+  .button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #fff;
+  }
+  .startBtn { background-color: #28a745; }
+  .pauseBtn { background-color: #ffc107; color: #000; }
+  .resetBtn { background-color: #dc3545; }
