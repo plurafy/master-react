@@ -21,7 +21,7 @@ export const withContainer = (
               Preview
             </h2>
           </div>
-          <div className="flex min-h-72 flex-1 items-center justify-center overflow-auto p-8">
+          <div className="flex min-h-72 flex-1 justify-center overflow-auto p-8">
             <Component {...props} />
           </div>
         </section>

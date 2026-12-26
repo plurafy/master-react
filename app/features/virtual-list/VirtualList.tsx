@@ -33,6 +33,7 @@ export const VirtualList = ({
         maxHeight: `${maxHeight}px`,
         overflowY: "auto",
         border: "1px solid #ccc",
+        width: "100%",
       }}
     >
       {/* Spacer div to force correct scrollbar size */}

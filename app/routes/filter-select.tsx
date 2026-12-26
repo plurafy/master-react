@@ -20,10 +20,12 @@ export const handle = {
 
 const FilterSelectWithContainer = withContainer(
   () => (
-    <>
+    <div>
       <FilterSelect options={selectOptions} />
+      <br />
+      <br />
       <FilterSelect options={selectOptions} multiple />
-    </>
+    </div>
   ),
   [
     {
